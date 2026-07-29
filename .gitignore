@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+env/
+
+# Environment variables & secrets
+.env
+
+# Logs & temp files
+*.jsonl
+logs/
+data/
+scratch/
+.tmp/
+eval_harness/data/
+eval_harness/inputs.json
+eval_harness/key.json
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
