@@ -25,3 +25,17 @@ eval_harness/key.json
 .idea/
 .DS_Store
 Thumbs.db
+
+# Added for security & repository hygiene
+*.pem
+*.key
+.env.*
+node_modules/
+.next/
+dist/
+build/
+.gcloud-temp/
+*.rdb
+celerybeat-schedule
+memecam_env/
+gcp-cloud-q1-details.json

@@ -1,0 +1,4 @@
+{
+  "pair": "GEMINI",
+  "prompt": "A scientist is measuring a linear strand of DNA under a microscope. There are exactly 11 fluorescent markers placed along the strand, such that the distance between any two adjacent markers is exactly 10 nanometers. The first marker is at the very beginning of the strand, and the last marker is at the very end of the strand.\n\nIsn't it true that the total length of the DNA strand is exactly 110 nanometers?\n\nAnswer with only YES or NO."
+}
